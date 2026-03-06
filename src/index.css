@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+
+:root {
+  --primary:     #1A6FB8;   /* Main brand color */
+  --primary-dark:#1E40AF;   /* Hover states */
+  --primary-light:#DBEAFE;  /* Backgrounds, cards */
+  --accent:      #0EA5E9;   /* CTAs, buttons */
+  --text-dark:   #1E3A5F;   /* Headings */
+  --bg-soft:     #F0F7FF;   /* Page background */
+}
